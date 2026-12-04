@@ -1,0 +1,19 @@
+/* FONTERY · 黑白极简 · 字体陈列列表 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff;color:#111;font-family:-apple-system,"Segoe UI",sans-serif}
+.page{max-width:960px;margin:0 auto;padding:60px 30px 90px}
+header{border-bottom:1px solid #111;padding-bottom:26px;margin-bottom:30px}
+header h1{font-family:Georgia,serif;font-size:52px;letter-spacing:10px;font-weight:400}
+header p{font-family:ui-monospace,monospace;font-size:9px;letter-spacing:5px;color:#999;margin-top:10px}
+.toolbar{display:flex;gap:20px;align-items:center;margin-bottom:40px;flex-wrap:wrap}
+.toolbar input[type=text]{flex:1;min-width:200px;border:0;border-bottom:1px solid #111;padding:10px 2px;font-family:Georgia,serif;font-size:18px;outline:none}
+.toolbar label{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:1px;color:#666;display:flex;align-items:center;gap:8px}
+.toolbar input[type=range]{width:100px;accent-color:#111}
+.toolbar b{color:#111;min-width:24px}
+.item{border-bottom:1px solid #e5e5e5;padding:34px 0;display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:baseline;transition:background .2s}
+.item:hover{background:#fafafa}
+.fname{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:1px;color:#999;line-height:1.8}
+.fname b{display:block;color:#111;font-size:12px}
+.fname span{color:#bbb}
+.sample{word-break:break-word;line-height:1.3}
+@media(max-width:700px){.page{padding:40px 20px}header h1{font-size:36px}.item{grid-template-columns:1fr;gap:10px}}
